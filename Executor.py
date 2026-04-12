@@ -53,9 +53,8 @@ while True:
                     
                     temperature = float(buffer[0].split(" ")[0])
                     ec =          float(buffer[1].split(" ")[0])
-                    voltage =     float(buffer[2].split(" ")[0])
-                    ph =          float(buffer[3].split(" ")[0])
-                    do =          float(buffer[4].split(" ")[0])
+                    ph =          float(buffer[2].split(" ")[0])
+                    do =          float(buffer[3].split(" ")[0])
                     
                     # ===========================================
                     '''
